@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App del Clima</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <main class="contenedor">
+        <h1>App del Clima</h1>
+
+        <!-- Formulario para buscar una ubicación -->
+        <form id="formulario">
+            <input type="text" id="campoUbicacion" placeholder="Ejemplo: Bogotá" autocomplete="off">
+            <button type="submit">Buscar</button>
+            <button type="button" id="botonRefrescar">Refrescar</button>
+        </form>
+
+        <!-- Mensajes de carga o error -->
+        <p id="mensaje" class="mensaje"></p>
+
+        <!-- Clima actual (se oculta hasta tener datos) -->
+        <section id="seccionActual" class="oculto">
+            <h2 id="lugar"></h2>
+            <p id="condicion" class="condicion"></p>
+            <p id="temperatura" class="temperatura"></p>
+            <p id="viento"></p>
+            <p id="lluvia"></p>
+        </section>
+
+        <!-- Pronóstico por horas -->
+        <section id="seccionHoras" class="oculto">
+            <h2>24 horas previas</h2>
+            <div id="listaPrevias" class="lista-horas"></div>
+
+            <h2>24 horas siguientes</h2>
+            <div id="listaSiguientes" class="lista-horas"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

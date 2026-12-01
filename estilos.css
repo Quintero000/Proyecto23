@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e8f1f8;
+    color: #222;
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #1f618d;
+}
+
+/* ---------- Formulario ---------- */
+#formulario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#campoUbicacion {
+    flex: 1;
+    min-width: 180px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+button {
+    padding: 10px 18px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #1f618d;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #154a6e;
+}
+
+/* ---------- Mensajes ---------- */
+.mensaje {
+    text-align: center;
+    min-height: 24px;
+}
+
+.mensaje.error {
+    color: #c0392b;
+}
+
+/* Animación de carga: el texto parpadea */
+.mensaje.cargando {
+    animation: parpadeo 1s infinite;
+}
+
+@keyframes parpadeo {
+    0%   { opacity: 1; }
+    50%  { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+
+.oculto {
+    display: none;
+}
+
+/* ---------- Clima actual ---------- */
+#seccionActual {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.temperatura {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.condicion {
+    font-size: 20px;
+    margin: 0;
+}
+
+/* ---------- Lista de horas ---------- */
+.lista-horas {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;      /* Scroll horizontal */
+    padding-bottom: 10px;
+}
+
+.hora {
+    background-color: white;
+    border-radius: 8px;
+    padding: 10px;
+    min-width: 110px;
+    text-align: center;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.hora strong {
+    display: block;
+    font-size: 18px;
+}
+
+/* Celulares */
+@media (max-width: 480px) {
+    .temperatura {
+        font-size: 40px;
+    }
+}
